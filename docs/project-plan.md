@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-12 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; Go in RC-003 (autonomous, not independent) | [bc4fe74] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-005 with its schedule row, scope coverage, dependency, risk and Gantt entries; filled the empty milestone column of the earlier gateways with links to their milestones on the git host; recorded the move of the end date, the domain, the open pull request #32, the prompt log, the missing workflow file and the sidebar comment in the Planning Assumptions and Open Issues; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-017: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-005 with its schedule row, scope coverage, dependency, risk and Gantt entries; filled the empty milestone column of the earlier gateways with links to their milestones on the git host; recorded the move of the end date, the domain, the open pull request #32, the prompt log, the missing workflow file and the sidebar comment in the Planning Assumptions and Open Issues; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-017: Go | [fddbb3c] |
 
 ---
 
@@ -109,3 +109,4 @@ A No-Go on a phase moves every later gateway and the end date by the rework time
 [ms-470]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/milestone/470
 [ms-471]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/milestone/471
 [ms-596]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/milestone/596
+[fddbb3c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/commit/fddbb3c54d19c73db0de9f780ecce3ab182a3bfe

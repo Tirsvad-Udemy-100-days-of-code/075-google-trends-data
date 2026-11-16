@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-12 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added RC-014 (MIL-004 code review) | [9f3d01a] |
 | 2026-11-12 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added RC-015 (published wiki checked) | [7cadbcb] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Updated for the baseline milestone MIL-005: added the domain education of the changed documents, the milestone MIL-005, the wiki and the review records RC-016 to RC-019; filled the concern coverage from the Go/No-Go criteria of the milestones; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Updated for the baseline milestone MIL-005: added the domain education of the changed documents, the milestone MIL-005, the wiki and the review records RC-016 to RC-019; filled the concern coverage from the Go/No-Go criteria of the milestones; reviewed in autonomous mode, not independent | [fddbb3c] |
 
 ---
 
@@ -94,3 +94,4 @@ updated whenever an artifact instance is created or reviewed.
 [RC-017]: ./reviews/rc-017-project-plan-baseline.md
 [RC-018]: ./reviews/rc-018-milestone-005.md
 [RC-019]: ./reviews/rc-019-wiki-baseline.md
+[fddbb3c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/commit/fddbb3c54d19c73db0de9f780ecce3ab182a3bfe

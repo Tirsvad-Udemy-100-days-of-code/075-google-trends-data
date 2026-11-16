@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-12 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; Go in RC-001 (autonomous, not independent) | [bc4fe74] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 8, a scope item, an out-of-scope item, a risk, an assumption and constraints for the baseline milestone MIL-005; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-016: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 8, a scope item, an out-of-scope item, a risk, an assumption and constraints for the baseline milestone MIL-005; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-016: Go | [fddbb3c] |
 
 ---
 
@@ -177,3 +177,4 @@ Proceed — the scope is small, the value is clear and the risks are mitigated.
 [bc4fe74]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/commit/bc4fe74dfe75aeeeb4608c64d8dc3ec0b2f17d10
 [PP-001]: ./project-plan.md
 [MIL-005]: ./milestones/mil-005-framework-baseline.md
+[fddbb3c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/commit/fddbb3c54d19c73db0de9f780ecce3ab182a3bfe
