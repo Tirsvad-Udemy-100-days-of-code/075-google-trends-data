@@ -1,4 +1,3 @@
-<!-- Written by hand; keep in step with the page list in Home. -->
 **Google Trends Data (Day 75)**
 
 - [Home](Home)
