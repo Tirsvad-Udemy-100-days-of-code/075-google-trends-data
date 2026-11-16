@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,10 +9,17 @@ description = "Day 75 of 100 Days of Code: combine Google Trends data with Tesla
 readme = "README.md"
 requires-python = ">=3.13"
 license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Jens Tirsvad Nielsen" }]
 dependencies = [
     "pandas>=2.2",
     "matplotlib>=3.9",
 ]
+
+[project.urls]
+Repository = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data"
+Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/wiki"
+"Issue tracker" = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/issues"
 
 [project.optional-dependencies]
 dev = [

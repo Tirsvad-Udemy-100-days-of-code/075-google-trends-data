@@ -29,6 +29,9 @@ time series comparable by resampling, and draw styled Matplotlib charts.
 | `data/` | The five course CSV files |
 | `notebooks/` | The Jupyter notebook that walks the lecture steps |
 | `docs/` | Project documents, screenshots and the wiki sources |
+| `framework/` | The SQA and QC framework (a git submodule) that the project documents follow |
+| `.editorconfig` | The editor settings of the framework baseline |
+| `.env.example` | Placeholders for the git host tokens that the framework scripts read; the program itself reads no setting from `.env` |
 
 ## 📋 Requirements
 
@@ -157,7 +160,7 @@ analysis; the binary is installed under `~/.opengrep/cli/latest/`):
 
 ## 📄 License
 
-GNU Affero General Public License v3.0, see [LICENSE](./LICENSE).
+GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later), see [LICENSE](./LICENSE).
 
 ## 🔗 Links
 
@@ -171,15 +174,12 @@ The documents a newcomer needs, in reading order.
 
 | Document | What it tells you |
 | --- | --- |
-| [AGENTS.md][agents] | The rules AI agents follow in this repository |
 | [Business Case][BC-001] | Why the project exists, its scope and success criteria |
 | [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
 | [Project Plan][PP-001] | The gateways and their schedule |
 | [Milestones][milestones] | One document per gateway: Go/No-Go criteria and tasks |
 | [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
 | [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
-| [Framework README][framework-readme] | The framework this project uses |
-| [Framework changelog][framework-changelog] | What changed in each framework release |
 
 ---
 
@@ -187,12 +187,9 @@ The documents a newcomer needs, in reading order.
 [documentation]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/wiki
 [wiki]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/wiki
 [issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/issues
-[agents]: ./AGENTS.md
 [BC-001]: ./docs/business-case.md
 [SA-001]: ./docs/stakeholder-analysis.md
 [PP-001]: ./docs/project-plan.md
 [milestones]: ./docs/milestones/
 [registry]: ./docs/artifact-registry.md
 [TM-001]: ./docs/sqa/traceability-matrix.md
-[framework-readme]: ./framework/README.md
-[framework-changelog]: ./framework/CHANGELOG.md

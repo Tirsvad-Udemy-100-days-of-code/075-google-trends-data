@@ -4,14 +4,15 @@
 | Key | Value |
 | --- | --- |
 | ID | BC-001 |
-| CrossReference | [SA-001] |
+| CrossReference | [SA-001], [PP-001], [MIL-005] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-12 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; Go in RC-001 (autonomous, not independent) | [bc4fe74] |
+| 2026-11-12 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; Go in RC-001 (autonomous, not independent) | [bc4fe74] |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 8, a scope item, an out-of-scope item, a risk, an assumption and constraints for the baseline milestone MIL-005; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-016: Go | pending |
 
 ---
 
@@ -61,6 +62,7 @@ languages.
    gained in each lecture step, with the same screenshots.
 5. Publish the repository with a description and topics and a history made of
    reviewed pull requests, one per milestone.
+6. Bring the finished project to the common baseline of the framework: the adopted framework release, a README that lists only the documents of the repository, licence and project URL metadata, the editor settings of the baseline, an `.env.example` in the framework's form and a traceability matrix that follows the new documents ([MIL-005]).
 
 ## Scope
 
@@ -73,6 +75,7 @@ languages.
 - Python 3.13 or newer, `venv`, `pyproject.toml`, Python `.gitignore`.
 - Jupyter notebook, README, unit tests, wiki in `en`, `da` and `ms`.
 - Static analysis with opengrep before each push.
+- The baseline milestone [MIL-005]: the framework release, the README without the private framework files in its appendix, licence and project URL metadata, `.editorconfig`, `.env.example`, a traceability matrix that follows the new documents, review records and the removal of the comment line at the top of the wiki sidebar, so that the sidebar starts with its title. It changes no behaviour of the program.
 
 ### Out of Scope
 
@@ -80,6 +83,7 @@ languages.
 - Hosting, a web UI or packaging for PyPI.
 - Google Colab specific setup.
 - Financial advice: the charts illustrate a lecture only.
+- Any change to `src/`, `tests/`, the notebook, the data, `docs/images/` or the wiki pages in the baseline milestone [MIL-005] (the only change of a wiki file is the removed comment line of `_Sidebar.md`). That milestone runs the tests only and fetches no new data.
 
 ## Expected Benefits
 
@@ -109,6 +113,7 @@ bootcamp and the practice of publishing small, reviewed, documented work.
 | 5 | Wiki languages | 3 languages with the same page set | Files `*.md`, `*-da.md`, `*-ms.md` |
 | 6 | Static analysis | 0 opengrep findings of severity error before push | opengrep report |
 | 7 | Repository metadata | Description and at least 5 topics set | Gitea repository API |
+| 8 | The baseline milestone is done (objective 6) | `framework/scripts/check-readme.sh`, `check-languages.sh`, `check-qc-tags.sh` and `check-editorconfig.sh` exit with code 0, `python -m pytest` passes, 100 % of the continuous integration (CI) checks of the pull request of [MIL-005] pass | The script exit codes and the pull request status on the git host |
 
 ## Risks
 
@@ -119,6 +124,7 @@ bootcamp and the practice of publishing small, reviewed, documented work.
 | Matplotlib behaves differently per platform | Screenshots differ from the lecture | Use the `Agg` backend for screenshots and set a minimum version |
 | Pandas resample alias `M` is deprecated | Warning or failure on new pandas | Use the current alias `ME` and test it |
 | Translations contain errors | Misleading wiki for Danish or Malay readers | English is authoritative; keep pages short; Product Owner reviews |
+| The documents of the baseline milestone [MIL-005] change documents that were accepted earlier, and an AI stand-in for S01 reviews them | A defect is missed because the review is not independent | Every review record of the baseline says `Mode: autonomous, not independent`, `src/`, `tests/`, the notebook and the data are not changed, the tests run before and after, and the end-of-run summary lists the reviews for challenge |
 
 ## Assumptions
 
@@ -128,6 +134,7 @@ bootcamp and the practice of publishing small, reviewed, documented work.
   personal learning project.
 - S02 and S03 are not interviewed; their needs are taken from the Product
   Owner's brief.
+- The Product Owner (PO) language is English. The PO domain is education since [MIL-005] (it was IT until then; the documents that [MIL-005] does not change keep the domain `it`, see the Open Issues of [PP-001]).
 
 ## Constraints
 
@@ -139,6 +146,8 @@ bootcamp and the practice of publishing small, reviewed, documented work.
   or committed.
 - GUI or end-to-end tests do not run on the host desktop.
 - One branch and one pull request per milestone.
+- The baseline milestone [MIL-005] starts 2026-11-16 and is finished within one week, by 2026-11-23. For [MIL-005] only, an AI stand-in for S01 reviews and accepts the changed documents.
+- The repository holds no secret and the program reads no environment variable: `.env.example` holds empty placeholders only.
 
 ## Cost–Benefit Assessment
 
@@ -166,3 +175,5 @@ Proceed — the scope is small, the value is clear and the risks are mitigated.
 
 [SA-001]: ./stakeholder-analysis.md
 [bc4fe74]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/075-google-trends-data/commit/bc4fe74dfe75aeeeb4608c64d8dc3ec0b2f17d10
+[PP-001]: ./project-plan.md
+[MIL-005]: ./milestones/mil-005-framework-baseline.md
