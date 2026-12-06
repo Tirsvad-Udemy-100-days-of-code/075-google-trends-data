@@ -1,0 +1,2 @@
+The notebook test reads a data file that is not in the repository.
+The scoped CI job python-tests (MIL-030 of TirSystem/git-workflows) skips a repository with this file; delete it to run the tests there.
